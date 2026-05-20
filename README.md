@@ -140,7 +140,7 @@ Anyone with the link can view
 
 # ▶️ Demo link
 
-
+[app link](https://ai-email-template-agent-eric-adjakossa.streamlit.app/)
 
 ---
 
