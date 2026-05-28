@@ -160,6 +160,7 @@ Anyone with the link can view
 
 Eric ADJAKOSSA
 
+Ph.D in Statistics | Data Scientist
 - LinkedIn: https://linkedin.com/in/adjakossaerich
 - GitHub: https://github.com/erichadjakossa
 
